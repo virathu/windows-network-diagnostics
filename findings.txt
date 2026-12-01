@@ -1,0 +1,20 @@
+WINDOWS NETWORK DIAGNOSTICS – FINDINGS
+
+1. ARP COMMAND (arp -a)
+- Displayed the ARP table.
+- Observed IP addresses and their corresponding MAC addresses.
+- Learned how devices are identified on a local network.
+
+2. NETSTAT COMMAND (netstat -ano)
+- Displayed active network connections.
+- Observed listening ports.
+- Identified process IDs (PIDs) associated with network connections.
+
+WHAT I LEARNED:
+- Basic Windows network troubleshooting.
+- Understanding IP and MAC address mapping.
+- Identifying active network connections.
+- Understanding listening ports and PIDs.
+
+CONCLUSION:
+This practical exercise helped me understand basic Windows networking commands and how they can be used for network diagnostics.
